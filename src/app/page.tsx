@@ -20,8 +20,10 @@ export default function Home() {
         media={<CommunityPhoto subject="conversation" eager sizes="(max-width: 736px) 90vw, (max-width: 1024px) 30vw, 38vw" />}
         intro={
           <>
-            <p>Following Christ in the footsteps of Saint John, the beloved disciple.</p>
-            <p>We are a Catholic religious community of brothers. Some are ordained as priests; others are not. Together we live a life of prayer, fraternity, study and mission in New Zealand.</p>
+            <p>Following Christ in the footsteps of <b>Saint John, the beloved disciple, </b>
+            we are a community in New Zealand of Catholic brothers and priests seeking to live this vocation through <b>prayer</b>, <b>fraternity</b>, <b>study</b> and <b>mission</b>. 
+           </p>
+            
           </>
         }
         actions={<><ButtonLink href="/our-life">Explore our life</ButtonLink><TextLink href="/vocations">Could Christ be calling you?</TextLink></>}
