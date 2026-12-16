@@ -9,7 +9,38 @@ export const metadata: Metadata = pageMetadata({
   path: "/",
 });
 
-const rhythm = ["Silent prayer, Lauds and Mass", "Study, work and mission", "Meals and fraternity", "Adoration and evening prayer"] as const;
+const rhythm = [
+  {
+    title: "Silent prayer and Lauds",
+    description:
+      "The day begins by silent prayer together with the eucharistic presence. It is followed by community singing of the Lauds.",
+  },
+  {
+    title: "Mass",
+    description:
+      "Daily celebration of the Eucharist is considered as the summit and a scenter of our day.",
+  },
+  {
+    title: "Study, mission and responsibility",
+    description:
+      "We set time apart every day for studies.  Most of our day is given to the service of our missions and for household tasks.",
+  },
+  {
+    title: "Meals and recreation",
+    description:
+      "We give importance of having some meals together as a way to share and live brotherhood. Every week we keep times for recreations and relaxing together.",
+  },
+  {
+    title: "Adoration",
+    description:
+      "The day returns to Christ in thanksgiving, prayers and intercession.",
+  },
+  {
+    title: "Evening time",
+    description:
+      "Readings, solitude or a good dinner together usually close the day of the brothers.",
+  }
+] as const;
 
 export default function Home() {
   return (
@@ -30,12 +61,12 @@ export default function Home() {
       />
 
       <Section eyebrow="Prayer · Fraternity · Truth · Mission" title="One life, held together in Christ" tone="paper">
-        <p className="lead">Prayer, fraternity, truth and mission belong together in one life consecrated to Christ.</p>
+        <p className="lead">Prayer, fraternity, study and mission are not separate realities in our life, but our way to live our religious consecration to God at the service of Church's evangelization. </p>
         <CardGrid columns={4}>
-          <EditorialCard number="01" title="Prayer"><p>Silent prayer, the Eucharist and Scripture draw us to Christ.</p></EditorialCard>
-          <EditorialCard number="02" title="Fraternity"><p>We share meals, work, responsibility and the ordinary demands of life together.</p></EditorialCard>
-          <EditorialCard number="03" title="Truth"><p>We seek understanding through philosophy and theology.</p></EditorialCard>
-          <EditorialCard number="04" title="Mission"><p>What we receive in prayer, we give in service.</p></EditorialCard>
+          <EditorialCard number="01" title="Prayer"><p>Christ is the source from whom everything flows and He wants us to remain with Him. Through silent prayer, the celebration of Eucharist and Adoration of the Blessed Sacrament, the Divine Office and <em>lectio divina</em>, we seek to answer His desire. These daily encounters with Christ shape our heart, our fraternity and our mission.</p></EditorialCard>
+          <EditorialCard number="02" title="Fraternity"><p>Jesus asks His disciples to love one another in following His example. We want to keep His word and choose to follow Christ as brothers, sharing prayers, meals, services, recreation and missions.</p></EditorialCard>
+          <EditorialCard number="03" title="Truth"><p>Search for the truth is for us our way to consecrate ourselves to God. It takes the form of listening to God in our life, permanent formation and entering into a dialogue with people of our time. In a particular way, we study philosophy and theology to form the intelligence for contemplation, discernment and mission.</p></EditorialCard>
+          <EditorialCard number="04" title="Mission"><p>The risen Christ wants his disciples to continue His mission. Our whole life is at the service of His will. Thus, we preach, teach, accompany, give retreats and share in the mission of the local Church.</p></EditorialCard>
         </CardGrid>
         <div className="actions"><TextLink href="/our-life">Discover the whole life</TextLink></div>
       </Section>
@@ -46,7 +77,8 @@ export default function Home() {
           <div className="split-copy">
             <h2>Following Christ with Saint John</h2>
             <p>Saint John heard the witness to Jesus, followed Him, and asked, “Where do you live?” Jesus replied, “Come and see.”</p>
-            <p>With John, we learn to remain in Christ’s friendship and bear witness to Him.</p>
+            <p>We recognized in us the attraction to live this particular vocation: to remain with Christ, to receive His friendship, to search for the truth, to live as brothers, to stand with Him at the Cross, to receive Mary as John did, and to bear witness to the risen Lord.
+            For us, Saint John is not simply a patron or an inspiration from the past. His gift of being the beloved disciple that we are to share, opens to us a way of following Christ: contemplative and apostolic, rooted in friendship with Jesus and given in service to others.</p>
             <TextLink href="/our-life#saint-john">Following the beloved disciple</TextLink>
           </div>
         </Split>
@@ -55,10 +87,20 @@ export default function Home() {
       <Section eyebrow="At Stella Maris Priory" title="Real brothers. A real rhythm of life." tone="blue">
         <Split>
           <div className="split-copy">
-            <p className="lead">Prayer, work and the common table shape our days at Stella Maris Priory. The rhythm is regular but not rigid.</p>
+            <p className="lead">Our daily rhythm has a regular shape, but it is not rigid. Apostolic responsibilities, parish ministry and particular community needs mean that some parts of the day vary.</p>
             <div className="actions"><ButtonLink href="/in-new-zealand/meet-the-brothers">Meet the brothers</ButtonLink><TextLink href="/in-new-zealand/pray-with-us">Pray with us</TextLink></div>
           </div>
-          <div><ul className="rhythm-summary">{rhythm.map((title) => <li key={title}>{title}</li>)}</ul><TextLink href="/our-life#daily-rhythm">An ordinary day</TextLink></div>
+          <div>
+            <ul className="rhythm-summary">
+              {rhythm.map((item) => (
+                <li key={item.title}>
+                  <h3>{item.title}</h3>
+                  <p>{item.description}</p>
+                </li>
+              ))}
+            </ul>
+            <TextLink href="/our-life#daily-rhythm">An ordinary day</TextLink>
+          </div>
         </Split>
       </Section>
 

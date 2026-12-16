@@ -435,6 +435,8 @@ button[type="submit"]:disabled { cursor: not-allowed; opacity: 0.58; }
 
 /* A compact gateway; the full daily rhythm belongs on Our Life. */
 .rhythm-summary { list-style: none; margin: 0 0 2rem; padding: 0; }
-.rhythm-summary li { padding: 1rem 0; border-bottom: 1px solid var(--line); font-family: var(--font-serif); font-size: 1.4rem; }
+.rhythm-summary li { padding: 1.15rem 0; border-bottom: 1px solid var(--line); }
+.rhythm-summary h3 { margin: 0 0 0.45rem; font-size: 1.4rem; line-height: 1.2; }
+.rhythm-summary p { margin: 0; font-size: 0.98rem; line-height: 1.5; }
 .formation-stages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 3rem; }
 @media (max-width: 46rem) { .formation-stages { grid-template-columns: 1fr; gap: 0; } }
