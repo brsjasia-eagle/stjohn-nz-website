@@ -108,11 +108,14 @@ export default function Home() {
         <Split>
         <CommunityPhoto subject="reading" />
         <div>
-        <p className="lead">We study so that truth can serve contemplation, people and mission.</p>
+        <p className="lead">
+        We consider the <b>human and Christian formation of the whole person</b> to be a key part of our mission. At the same time, the charism of Saint John has a particular focus on the search for wisdom: 
+        the wisdom that John received as he rested on the heart of Jesus at the Last Supper; the wisdom that grows through meditation on Scripture and the study of theology; and even the wisdom that human intelligence is capable of discovering.
+        </p>
         <div className="wisdom-summary">
-          <EditorialCard title="Philosophical"><p>Seeking truth about reality and the human person.</p></EditorialCard>
-          <EditorialCard title="Theological"><p>Seeking understanding of what God reveals.</p></EditorialCard>
-          <EditorialCard title="Mystical"><p>Knowing God through prayer and charity.</p></EditorialCard>
+          <EditorialCard title="Philosophical"><p>Asks what is true about reality and the human person.</p></EditorialCard>
+          <EditorialCard title="Theological"><p>Listens to what God has revealed and seeks to understand it through faith.</p></EditorialCard>
+          <EditorialCard title="Mystical wisdom"><p>Opens us to the life of Christ from prayer, contemplation and charity.</p></EditorialCard>
         </div>
         <div className="actions"><TextLink href="/our-life#study">Why we study</TextLink></div>
         </div>
@@ -120,12 +123,12 @@ export default function Home() {
       </Section>
 
       <Section eyebrow="Mission in New Zealand" title="Rooted here. Sent for others." tone="ivory">
-        <p className="lead">From our home in Christchurch, we serve the local Church through preaching, formation, accompaniment and parish ministry.</p>
+        <p className="lead">We are in New Zealand to serve the local Church, especially by responding to the spiritual thirst of the people we encounter. Our mission flows from our life as Brothers: <b>prayer</b>, <b>fraternity</b> and the search for <b>truth and wisdom</b>. Without these, we cannot give the best of ourselves or bear the fruit that the Church entrusts to us.</p>
         <CardGrid columns={4}>
-          <EditorialCard title="Preach"><p>Preaching, retreats and missions.</p></EditorialCard>
-          <EditorialCard title="Form"><p>Formation for Christian life.</p></EditorialCard>
-          <EditorialCard title="Accompany"><p>Spiritual accompaniment and university ministry.</p></EditorialCard>
-          <EditorialCard title="Serve"><p>Parish ministry and the sacraments.</p></EditorialCard>
+          <EditorialCard title="Preach"><p>Preaching the Gospel through homilies, retreats, parish missions and evangelization.</p></EditorialCard>
+          <EditorialCard title="Form"><p>Offering formation in philosophy, theology and the Christian life, helping people grow in wisdom and faith.</p></EditorialCard>
+          <EditorialCard title="Accompany"><p>Walking alongside people through spiritual accompaniment, young adult and university ministry, helping them grow in friendship with Christ and discern His call.</p></EditorialCard>
+          <EditorialCard title="Serve"><p>Serving the local Church through parish ministry, the celebration of the sacraments and the pastoral responsibilities entrusted to the Brothers.</p></EditorialCard>
         </CardGrid>
         <div className="actions"><TextLink href="/in-new-zealand">Our mission in New Zealand</TextLink></div>
       </Section>
@@ -143,15 +146,17 @@ export default function Home() {
         </div>
       </Section>
 
-      <Section eyebrow="Vocations" title="Could Christ be calling you?" tone="paper" className="vocation-cta">
+      <Section eyebrow="Vocations" title="Could Christ be calling you to be a Brother of Saint John?" tone="paper" className="vocation-cta">
         <Split>
           <div className="split-copy">
-            <Quote>You do not need to know the answer before you contact us.</Quote>
+            <Quote>Only you can answer this question, in a personal dialogue with Jesus.</Quote>
           </div>
           <div className="split-copy">
-            <p>Begin with an informal conversation and room for honest questions.</p>
-            <p>Meet us in Christchurch, or begin online from elsewhere in New Zealand or Oceania.</p>
-            <div className="actions"><ButtonLink href="/vocations#start-a-conversation">Start a conversation</ButtonLink><TextLink href="/vocations#discernment">How discernment works</TextLink></div>
+            <p>God knows our lives, and He has sown in each of us the seed of His grace. As in the parable, we often recognize what God has planted only as it begins to grow. Discernment of a vocation is therefore a gradual journey: learning to recognize, little by little, God’s work within us and discovering where He is calling us. “You will know them by their fruits,” says Jesus.</p>
+            <p>If you desire to begin this journey, come and see us in Christchurch, New Zealand. If you live too far away, we can also meet with you online.</p>
+            <div className="actions"><ButtonLink href="/vocations#start-a-conversation">Start a conversation</ButtonLink>
+            {/* <TextLink href="/vocations#discernment">How discernment works</TextLink> */}
+            </div>
           </div>
         </Split>
       </Section>
